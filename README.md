@@ -1,11 +1,8 @@
 <!--
   Profile README for Yogesh Prajapati.
-  Add the generated banner at assets/github-banner.png to activate the header image.
 -->
 
 <div align="center">
-  <img src="assets/github-banner.png" alt="Yogesh Prajapati — Frontend Developer, React and MERN Stack" width="100%" />
-
   <h1>Hi, I'm Yogesh Prajapati 👋</h1>
   <h3>Frontend Developer | React & MERN Stack Learner</h3>
   <p>Building practical web experiences and growing through hands-on development.</p>
