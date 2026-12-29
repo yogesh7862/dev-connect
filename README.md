@@ -6,8 +6,8 @@
   <h1>Hi, I'm Yogesh Prajapati 👋</h1>
   <h3>Frontend Developer | React & MERN Stack Learner</h3>
   <p>Building practical web experiences and growing through hands-on development.</p>
-  <a href="https://github.com/yogesh7862">
-    <img src="https://img.shields.io/badge/GitHub-yogesh7862-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+  <a href="https://github.com/yogeshprajapati-J">
+    <img src="https://img.shields.io/badge/GitHub-yogeshprajapati-J-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
 </div>
 
@@ -57,24 +57,24 @@
 
 | Project | What it demonstrates | Stack |
 |---|---|---|
-| [E-commerce Web App](https://github.com/yogesh7862/ecommerc) | Product browsing, cart, checkout and order-creation flow | React, Node.js, Express |
-| [Food Ordering UI](https://github.com/yogesh7862/Food--Deeal) | Food-ordering frontend and navigation | React, Vite |
-| [Shows Gallery](https://github.com/yogesh7862/showsGallery) | Searchable show collection and detail pages | React, React Router |
-| [React API Practice](https://github.com/yogesh7862/todo) | API requests, component state and routing | React, Axios |
-| [Portfolio](https://github.com/yogesh7862/yogesh-Portfolio) | Personal portfolio project | HTML, CSS, JavaScript |
+| [E-commerce Web App](https://github.com/yogeshprajapati-J/ecommerc) | Product browsing, cart, checkout and order-creation flow | React, Node.js, Express |
+| [Food Ordering UI](https://github.com/yogeshprajapati-J/Food--Deeal) | Food-ordering frontend and navigation | React, Vite |
+| [Shows Gallery](https://github.com/yogeshprajapati-J/showsGallery) | Searchable show collection and detail pages | React, React Router |
+| [React API Practice](https://github.com/yogeshprajapati-J/todo) | API requests, component state and routing | React, Axios |
+| [Portfolio](https://github.com/yogeshprajapati-J/yogesh-Portfolio) | Personal portfolio project | HTML, CSS, JavaScript |
 
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yogesh7862&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogesh7862&layout=compact&hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yogeshprajapati-J&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshprajapati-J&layout=compact&hide_border=true" alt="Most used languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=yogesh7862&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=yogeshprajapati-J&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 ## 🤝 Connect
 
-- GitHub: [@yogesh7862](https://github.com/yogesh7862)
+- GitHub: [@yogeshprajapati-J](https://github.com/yogeshprajapati-J)
 - Location: Ahmedabad, India
 
 ---
